@@ -2,7 +2,7 @@
 
 Interactive analytics project that shows which Nassau Candy products and divisions really drive profit, and which ones put margin at risk.
 
-**Live dashboard:** _add your Streamlit link here_  
+**Live dashboard:** https://g4zqgmpg6awjso8s7fp8q7.streamlit.app/  
 **Research paper:** [`report/Research_Paper_Nassau_Candy.pdf`](report/Research_Paper_Nassau_Candy.pdf)  
 **Executive summary:** [`report/Executive_Summary_Nassau_Candy.pdf`](report/Executive_Summary_Nassau_Candy.pdf)
 
